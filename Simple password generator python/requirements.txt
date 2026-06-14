@@ -1,0 +1,9 @@
+# pyperclip — cross-platform clipboard access (Windows/macOS/Linux)
+pyperclip>=1.8.2
+
+# pytest — for running the unit-test suite (optional for production)
+pytest>=8.0.0
+
+# Note: tkinter is part of the Python standard library and does not
+# need to be installed separately. If tkinter is missing on Linux,
+# install it with: sudo apt-get install python3-tk
